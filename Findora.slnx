@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Koza/" />
+  <Folder Name="/Koza/Infrastructure/" />
+  <Folder Name="/Koza/Infrastructure/Common/" />
+  <Folder Name="/Koza/Infrastructure/RestApi/">
+    <Project Path="../Koza/Infrastructure/RestApi/Koza.Infra.RestApi.Hosting/Koza.Infra.RestApi.Hosting.csproj" Id="09861b81-eb11-4d62-ac6d-8a4f65cbeb3b" />
+  </Folder>
+  <Folder Name="/Tool/">
+    <Project Path="Tool/Findora.Tool.Bootstrap.Indexer/Findora.Tool.Bootstrap.Indexer.csproj" />
+  </Folder>
+</Solution>
